@@ -1,0 +1,94 @@
+p {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.cus-drop-zone {
+  min-height: 50vh;
+  padding: 10px;
+  width: 90%;
+  border: 3px solid black;
+  border-radius: 15px;
+  margin-top: 35px;
+}
+.cus-drop-zone h3 {
+  text-align: center;
+}
+#todo {
+  border-color: rgb(202, 46, 7);
+  transition: 0.3s;
+}
+#todo:hover {
+  box-shadow: rgb(182, 60, 22) 0px 4px 12px;
+}
+#todo div {
+  background-color: red;
+}
+#doing {
+  border-color: rgb(167, 235, 10);
+  transition: 0.3s;
+}
+#doing:hover {
+  box-shadow: rgb(106, 200, 169) 0px 4px 12px;
+}
+#doing div {
+  background-color: yellowgreen;
+}
+#done {
+  border-color: darkorchid;
+  transition: 0.3s;
+}
+#done div {
+  background-color: rgb(182, 0, 100);
+}
+#done:hover {
+  box-shadow: rgb(195, 5, 111) 0px 4px 12px;
+}
+.cus-item {
+  border-radius: 5px;
+  padding: 5px 10px;
+  text-align: center;
+  transition: 0.3s;
+  margin-top: 18px;
+}
+.drag-item {
+  border-style: dashed;
+}
+.cus-trash {
+  position: relative;
+  align-items: center;
+  width: 100px;
+  height: 50px;
+  background-color: rgb(252, 56, 56);
+  color: white;
+  border: 1px solid red;
+  border-radius: 5px;
+  top: 35px;
+  right: 55px;
+}
+.cus-trash:hover {
+  border-style: dashed;
+}
+.trash-icon {
+  position: absolute;
+  top: 25px;
+  left: 38px;
+  color: white;
+}
+.d-flex {
+  position: absolute;
+  top: 35px;
+  left: 310px;
+}
+.product-control {
+  border-radius: 10px;
+  border-width: 0.001px;
+  border-color: green;
+  border-style: groove;
+}
+.container h3{
+    font-style: italic;
+    font-weight: bold;
+    color: blue;
+    
+}
